@@ -184,40 +184,40 @@
       ],
     },
 
-    'say-it': {
-      kind: 'Full-Stack Web Application',
-      title: 'Say It, Not Just You',
+    'ai-trading-office': {
+      kind: 'Live Multi-Agent AI App · Fly.io',
+      title: 'Virtual AI Trading Office',
       subtitle:
-        'An anonymous community message board where visitors share thoughts, confessions, and advice, search topics, join comment threads, and react with hearts — with zero account friction.',
+        'An interactive isometric trading firm powered by 20 autonomous AI agents across 6 departments — orchestrating market research, backtesting, paper trading, risk guardrails, and executive CEO controls live on Fly.io.',
       portrait: false,
       links: [
-        { label: 'Visit Live Site', url: 'https://say-it-not-just-you.vercel.app', primary: true },
-        { label: 'GitHub Repository', url: 'https://github.com/1nsayne/Say-it.-Not-just-you' },
+        { label: 'Launch Live App', url: 'https://ai-trading-office.fly.dev', primary: true },
       ],
       facts: [
-        { label: 'Type', value: 'Community Board' },
-        { label: 'Role', value: 'Full-Stack Developer' },
-        { label: 'Backend', value: 'Firebase Firestore' },
-        { label: 'Access', value: 'Zero-signup posting' },
+        { label: 'Hosting', value: 'Fly.io (Singapore · sin)' },
+        { label: 'Agents', value: '20 Autonomous AI Agents' },
+        { label: 'Backend', value: 'FastAPI + SQLite Volume' },
+        { label: 'Frontend', value: 'React, TypeScript & Vite' },
       ],
       overview:
-        'Built to give people a calm, low-friction space to share anonymous letters and read relatable community stories. Pairs a clean real-time feed with protected admin moderation controls.',
+        'Virtual AI Trading Office simulates a complete quantitative trading company in real time. Agents across COO, Research, Quant, Trading, Risk, Analytics, and AI Engineering physically move through an isometric office while running an 8-stage autonomous strategy validation and paper-trading loop.',
       highlights: [
-        'Implemented anonymous posting with category tags, character validation, timestamps, and live Firestore syncing.',
-        'Built real-time keyword search, feed sorting, comment threads, and session-tracked heart reactions.',
-        'Created an authenticated admin moderation dashboard to monitor post/comment metrics and remove abusive content.',
+        'Architected a FastAPI backend exposing real-time state, candle data, autonomous department cycles, quant experiments, CEO chat, announcements, emergency meetings, and approval workflows.',
+        'Built an interactive isometric pixel-art office UI in React, TypeScript, and Tailwind CSS with dynamic day/night cycles, weather, themes, lofi audio controls, and live agent status tracking.',
+        'Implemented automated risk governance through Chief Risk Officer (CRO) drawdown cooldowns and structured strategy validation gates before paper execution.',
+        'Containerized the full-stack application with Docker and deployed to Fly.io with a persistent 1 GB SQLite volume (/data/trading_office.db) and automated /health monitoring.',
       ],
       specs: [
-        { title: 'Zero-Friction UX', detail: 'Visitors post, comment, and react immediately while browser session tracking enforces one heart per user.' },
-        { title: 'Topic Organization', detail: 'Supports categorized browsing and real-time keyword filtering across community letters.' },
-        { title: 'Admin Moderation', detail: 'Protected moderator routes for reviewing platform stats and managing posts or comments.' },
+        { title: '6 Autonomous Departments', detail: 'Coordinates 20 specialized AI roles including Macro Research, Quant Backtesting, Lead AI Trading, CRO Risk Control, Trade Forensics, and AI Engineering.' },
+        { title: 'CEO Command HQ', detail: 'Chat directly with any agent, trigger cycles or emergency meetings, adjust simulation clock speed, generate executive reports, and approve strategies.' },
+        { title: 'Fly.io Container Infrastructure', detail: 'Single-container FastAPI + built SPA deployment in sin region with forced HTTPS, persistent mounted SQLite volume, and 30s health checks.' },
       ],
-      stack: ['React', 'TypeScript', 'Vite', 'Firebase Firestore', 'Vercel'],
+      stack: ['React', 'TypeScript', 'Tailwind CSS', 'Vite', 'FastAPI', 'Python', 'SQLite', 'Docker', 'Fly.io'],
       shots: [
         {
-          label: 'Community Feed',
-          src: 'assets/img/projects/say-it-not-just-for-you/say-it-ui.png',
-          caption: 'Community feed interface with search, category tags, sorting, voting/hearts, and discussion threads.',
+          label: 'Live Isometric Office & CEO HQ',
+          src: 'assets/img/projects/ai-trading-office/office_live.png',
+          caption: 'Live production view on Fly.io showing 20 AI agents across isometric office rooms alongside the real-time CEO Command HQ, CRO risk cooldown banner, and 8-stage research loop.',
         },
       ],
     },
