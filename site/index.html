@@ -2,930 +2,498 @@
 <html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
-  <title>Eljan Ajento — Developer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eljan Ajento — Full-Stack Web &amp; Android Developer</title>
+  <meta name="description" content="Portfolio of Eljan Ajento (1nsayne) — Full-Stack Web & Android Developer building React, TypeScript, Next.js, and Kotlin applications." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Eljan Ajento — Full-Stack Web &amp; Android Developer" />
+  <meta property="og:description" content="Full-Stack Web & Android Developer building clean web platforms, internal business tools, and native Android apps." />
+  <meta property="og:url" content="https://eljan-ajento.vercel.app" />
+  <meta property="og:image" content="https://eljan-ajento.vercel.app/assets/img/AJENTO,%20ELJAN.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#09090b" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2309090b'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23f4f4f5' font-family='system-ui,sans-serif' font-size='14' font-weight='700'%3EEA%3C/text%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('ea-theme');
+        var theme = saved === 'light' || saved === 'dark' ? saved : 'dark';
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {}
+    })();
+  </script>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <nav class="nav" role="navigation" aria-label="Main navigation">
-    <div class="nav-inner">
-      <div class="nav-brand">
-        <span class="bracket">&lt;</span>EA<span class="bracket">/&gt;</span>
+  <header class="header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Eljan Ajento home">
+        <span class="brand-mark" aria-hidden="true">EA</span>
+        <span class="brand-name">Eljan Ajento</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="#work">Work</a>
+        <a href="#experience">Experience</a>
+        <a href="#stack">Stack</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch color theme" title="Switch color theme">
+          <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+
+        <a class="btn btn-sm btn-primary" href="assets/docs/Eljan_Ajento_Developer_Resume.pdf" download>
+          Resume
+        </a>
+
+        <button class="icon-btn mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="Toggle menu" aria-expanded="false">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 17h16"></path>
+          </svg>
+        </button>
       </div>
-      <div class="nav-links">
-        <a class="nav-link" href="#about">About</a>
-        <a class="nav-link" href="#experience">Experience</a>
-        <a class="nav-link" href="#projects">Projects</a>
-        <a class="nav-link" href="#skills">Skills</a>
-        <a class="nav-link" href="#education">Education</a>
-      </div>
-        <div class="nav-right">
-        <a href="mailto:eljanajento2003@gmail.com" class="hire-btn">Hire me</a>
-        <div class="toggle-wrap">
-          <span class="toggle-lbl" id="themeLabel">Dark</span>
-          <button class="theme-toggle" id="themeBtn" aria-label="Toggle light/dark mode"></button>
-        </div>
-        </div>
-      </div>
-  </nav>
-
-  <main class="page">
-    <div class="layout">
-      <div>
-        <article class="hero-card" id="about">
-          <div class="hero-cover" aria-hidden="true"></div>
-          <div class="hero-body">
-            <div class="avatar-row">
-              <div class="avatar" aria-label="Eljan Ajento">
-                <img src="assets/img/AJENTO,%20ELJAN.jpg" alt="Eljan Ajento">
-                <button class="avatar-edit" aria-label="Change profile photo">📷</button>
-              </div>
-              <div class="hero-actions">
-                <a href="mailto:eljanajento2003@gmail.com" class="btn-primary">✉ Contact</a>
-                <a href="https://linkedin.com/in/eljan-ajento" target="_blank" rel="noopener" class="btn-ghost">LinkedIn ↗</a>
-                <a href="https://github.com/1nsayne" target="_blank" rel="noopener" class="btn-ghost">GitHub ↗</a>
-              </div>
-            </div>
-
-            <div class="badge-otw" style="margin-bottom:12px;">
-              <span class="otw-dot"></span>
-              Open to work
-            </div>
-
-            <h1 class="hero-name">Eljan Ajento</h1>
-            <p class="hero-headline">Web Developer · React, TypeScript &amp; modern JavaScript</p>
-
-            <div class="hero-meta">
-              <span>📍 Camarines Norte, Philippines</span>
-              <span>🎓 BSIT · University of Camarines Norte</span>
-            </div>
-
-            <p class="about-text clamped" id="aboutText">
-              A Developer with a focus on creating efficient, interactive front-end components using React and modern JavaScript frameworks. Adept at optimizing application performance and translating design into functional code while ensuring quality through rigorous testing. Experienced building full-stack solutions with Firebase and Supabase — authentication, database connectivity, and REST APIs. Committed to collaborating effectively with cross-functional teams to deliver high-caliber web solutions. Currently leveraging AI-assisted tools like Claude AI and OpenAI Codex to accelerate development and maintain documentation quality.
-            </p>
-            <button class="show-more-btn" id="showMoreBtn" aria-expanded="false">Show more ↓</button>
-          </div>
-
-          <!-- banner removed per request -->
-        </article>
-
-        <section class="card" id="experience" aria-label="Experience">
-          <div class="card-inner">
-            <div class="section-head">
-              <h2 class="section-title">Experience</h2>
-            </div>
-
-            <div class="timeline">
-              <div class="tl-item">
-                <div class="tl-dot active" aria-hidden="true"></div>
-                <div class="tl-header">
-                  <p class="tl-title">IT Intern</p>
-                  <span class="tl-date">Feb – May 2026</span>
-                </div>
-                <p class="tl-company">Digital Minds BPO Services Inc. · Camarines Norte</p>
-                <ul class="tl-bullets">
-                  <li>Built intuitive UI components with React, TypeScript, and Vite, improving user experience and operational efficiency.</li>
-                  <li>Implemented secure authentication and data management via Firebase and Supabase with role-based access control.</li>
-                  <li>Developed scalable features for ~300 internal users, significantly improving HR workflow processes.</li>
-                  <li>Collaborated with the dev team on ticket monitoring and workflow automation features.</li>
-                  <li>Leveraged Claude AI and OpenAI Codex for debugging, refactoring, and documentation.</li>
-                </ul>
-              </div>
-
-              <div class="tl-item">
-                <div class="tl-dot" aria-hidden="true"></div>
-                <div class="tl-header">
-                  <p class="tl-title">Freelance AI-Assisted Web &amp; App Developer</p>
-                  <span class="tl-date">2024 – Present</span>
-                </div>
-                <p class="tl-company">Self-Employed · Camarines Norte</p>
-                <ul class="tl-bullets">
-                  <li>Engineered and maintained custom web applications and internal tools using modern JavaScript frameworks and cloud services.</li>
-                  <li>Developed responsive, accessible UIs with React and CSS ensuring optimal cross-device experience.</li>
-                  <li>Built full-stack solutions with auth, database connectivity, and REST API integration.</li>
-                  <li>Transformed client specs into scalable architectural designs and optimized existing systems for performance.</li>
-                </ul>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <section class="card" id="projects" aria-label="Projects">
-          <div class="card-inner">
-            <div class="section-head">
-              <h2 class="section-title">Projects</h2>
-            </div>
-
-            <div class="projects-grid">
-              <article class="proj-card spotlight-card" tabindex="0" role="button" aria-label="Open HR Ticketing System project details" data-modal-target="hrProjectModal" style="--spotlight-color:rgba(79,142,247,.22);">
-                <div class="spotlight-glow" aria-hidden="true"></div>
-                <div class="project-shot dashboard-shot thumbnail-shot" role="img" aria-label="Screenshot thumbnail of the HR Ticketing System dashboard">
-                  <img class="project-thumb-img" src="assets/img/projects/hr-ticketing/dashboard.png" alt="HR Ticketing System dashboard screenshot">
-                  <div class="shot-fallback" aria-hidden="true">
-                    <div class="shot-topbar">
-                      <span></span><span></span><span></span>
-                    </div>
-                    <div class="shot-layout">
-                      <div class="shot-side">
-                        <span></span><span></span><span></span><span></span>
-                      </div>
-                      <div class="shot-main">
-                        <div class="shot-stat-row">
-                          <span></span><span></span><span></span>
-                        </div>
-                        <div class="shot-table">
-                          <span></span><span></span><span></span><span></span>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div class="project-body">
-                  <p class="proj-name">HR Ticketing System (DMTS)</p>
-                  <p class="proj-desc">Internal support platform for 300 employees, covering HR requests, ticket workflows, employee records, archives, and role-based access.</p>
-                  <div class="proj-tags-wrap" aria-label="Technologies used">
-                    <span class="proj-tag">React</span>
-                    <span class="proj-tag">TypeScript</span>
-                    <span class="proj-tag">Firebase</span>
-                  </div>
-                  <div class="proj-footer">
-                    <span class="proj-link">View details</span>
-                    <a class="proj-link" href="https://github.com/1nsayne/HR-Ticketing-System" target="_blank" rel="noopener noreferrer">GitHub</a>
-                  </div>
-                </div>
-              </article>
-
-              <article class="proj-card spotlight-card" tabindex="0" role="button" aria-label="Open Say It, Not Just You project details" data-modal-target="sayItProjectModal" style="--spotlight-color:rgba(34,197,94,.2);">
-                <div class="spotlight-glow" aria-hidden="true"></div>
-                <div class="project-shot thumbnail-shot" role="img" aria-label="Screenshot thumbnail of Say It, Not Just You">
-                  <img class="project-thumb-img" src="assets/img/projects/say-it-not-just-for-you/say-it-ui.png" alt="Say It, Not Just You community feed screenshot">
-                </div>
-                <div class="project-body">
-                  <p class="proj-name">Say It, Not Just You</p>
-                  <p class="proj-desc">Anonymous community message board where users can post thoughts, react with hearts, search discussions, and comment without creating an account.</p>
-                  <div class="proj-tags-wrap" aria-label="Technologies used">
-                    <span class="proj-tag">React</span>
-                    <span class="proj-tag">TypeScript</span>
-                    <span class="proj-tag">Firestore</span>
-                  </div>
-                  <div class="proj-footer">
-                    <span class="proj-link">View details</span>
-                  </div>
-                </div>
-              </article>
-
-              <article class="proj-card spotlight-card" tabindex="0" role="button" aria-label="Open POS System project details" data-modal-target="posProjectModal" style="--spotlight-color:rgba(14,165,233,.22);">
-                <div class="spotlight-glow" aria-hidden="true"></div>
-                <div class="project-shot thumbnail-shot" role="img" aria-label="Screenshot thumbnail of the POS System checkout screen">
-                  <img class="project-thumb-img" src="assets/img/projects/pos-system/pos_main.png" alt="POS System checkout screenshot">
-                </div>
-                <div class="project-body">
-                  <p class="proj-name">POS System</p>
-                  <p class="proj-desc">Offline point-of-sale app with secure user roles, product inventory, checkout cart, barcode scanning, receipt printing, reports, and SQLite storage.</p>
-                  <div class="proj-tags-wrap" aria-label="Technologies used">
-                    <span class="proj-tag">Python</span>
-                    <span class="proj-tag">SQLite</span>
-                    <span class="proj-tag">Barcode</span>
-                  </div>
-                  <div class="proj-footer">
-                    <span class="proj-link">View details</span>
-                  </div>
-                </div>
-              </article>
-
-              <article class="proj-card spotlight-card" aria-label="Upcoming project preview" style="--spotlight-color:rgba(167,139,250,.24);">
-                <div class="spotlight-glow" aria-hidden="true"></div>
-                <div class="project-shot thumbnail-shot" role="img" aria-label="Work in progress project preview">
-                  <span class="wip-preview-emoji" aria-hidden="true">🛠️</span>
-                </div>
-                <div class="project-body">
-                  <p class="proj-name">Work in Progress 🚧</p>
-                  <p class="proj-desc">A new project is in progress, shaped around clean UI, practical workflows, responsive screens, and the same polished feel as the rest of this portfolio.</p>
-                  <div class="proj-tags-wrap" aria-label="Technologies used">
-                    <span class="proj-tag">Planning</span>
-                    <span class="proj-tag">UI</span>
-                    <span class="proj-tag">WIP</span>
-                  </div>
-                  <div class="proj-footer">
-                    <span class="proj-link">Coming soon</span>
-                  </div>
-                </div>
-              </article>
-            </div>
-          </div>
-        </section>
-
-        <section class="card tech-stack-card" id="skills" aria-label="Tech Stack">
-          <div class="card-inner">
-            <div class="section-head">
-              <h2 class="section-title"><span class="section-title-icon" aria-hidden="true">🛠️</span> Tech Stack</h2>
-            </div>
-
-            <div class="skill-group">
-              <p class="skill-group-label">Languages</p>
-              <div class="skill-chips">
-                <img class="tech-badge" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=black" alt="JavaScript">
-                <img class="tech-badge" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&amp;logo=typescript&amp;logoColor=white" alt="TypeScript">
-                <img class="tech-badge" src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&amp;logo=java&amp;logoColor=white" alt="Java">
-                <img class="tech-badge" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python">
-                <img class="tech-badge" src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&amp;logo=csharp&amp;logoColor=white" alt="C#">
-                <img class="tech-badge" src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&amp;logo=php&amp;logoColor=white" alt="PHP">
-                <img class="tech-badge" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white" alt="HTML5">
-                <img class="tech-badge" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&amp;logo=css3&amp;logoColor=white" alt="CSS3">
-                <img class="tech-badge" src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&amp;logo=mysql&amp;logoColor=white" alt="SQL">
-              </div>
-            </div>
-
-            <div class="skill-group">
-              <p class="skill-group-label">Frameworks &amp; Libraries</p>
-              <div class="skill-chips">
-                <img class="tech-badge" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&amp;logo=react&amp;logoColor=61DAFB" alt="React">
-                <img class="tech-badge" src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js">
-                <img class="tech-badge" src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&amp;logo=vuedotjs&amp;logoColor=white" alt="Vue.js">
-                <img class="tech-badge" src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&amp;logo=tailwindcss&amp;logoColor=white" alt="Tailwind CSS">
-              </div>
-            </div>
-
-            <div class="skill-group">
-              <p class="skill-group-label">Backend &amp; APIs</p>
-              <div class="skill-chips">
-                <img class="tech-badge" src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js">
-                <img class="tech-badge" src="https://img.shields.io/badge/Express-000000?style=for-the-badge&amp;logo=express&amp;logoColor=white" alt="Express">
-                <img class="tech-badge" src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI">
-                <img class="tech-badge" src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&amp;logo=laravel&amp;logoColor=white" alt="Laravel">
-              </div>
-            </div>
-
-            <div class="skill-group">
-              <p class="skill-group-label">AI, ML &amp; Data Science</p>
-              <div class="skill-chips">
-                <img class="tech-badge" src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&amp;logo=tensorflow&amp;logoColor=white" alt="TensorFlow">
-              </div>
-            </div>
-
-            <div class="skill-group">
-              <p class="skill-group-label">Databases &amp; Cache</p>
-              <div class="skill-chips">
-                <img class="tech-badge" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL">
-                <img class="tech-badge" src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&amp;logo=mysql&amp;logoColor=white" alt="MySQL">
-                <img class="tech-badge" src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&amp;logo=sqlite&amp;logoColor=white" alt="SQLite">
-                <img class="tech-badge" src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&amp;logo=firebase&amp;logoColor=black" alt="Firebase">
-                <img class="tech-badge" src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&amp;logo=supabase&amp;logoColor=white" alt="Supabase">
-              </div>
-            </div>
-
-            <div class="skill-group">
-              <p class="skill-group-label">Software &amp; Tools</p>
-              <div class="skill-chips">
-                <img class="tech-badge" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub">
-                <img class="tech-badge" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git">
-                <img class="tech-badge" src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&amp;logo=visualstudiocode&amp;logoColor=white" alt="VS Code">
-              </div>
-            </div>
-
-            <div class="skill-group" style="margin-bottom:0;">
-              <p class="skill-group-label">Cloud &amp; DevOps</p>
-              <div class="skill-chips">
-                <img class="tech-badge" src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Vercel">
-                <img class="tech-badge" src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&amp;logo=cloudflare&amp;logoColor=white" alt="Cloudflare">
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <section class="card" id="education" aria-label="Education">
-          <div class="card-inner">
-            <div class="section-head">
-              <h2 class="section-title">Education</h2>
-            </div>
-            <div class="edu-item">
-              <div class="edu-logo" aria-hidden="true">
-                <img src="assets/img/Welcome-Banner.png" alt="">
-              </div>
-              <div>
-                <p class="edu-title">Bachelor of Science in Information Technology (BSIT)</p>
-                <p class="edu-school">University of Camarines Norte</p>
-                <p class="edu-date">2022-2026</p>
-              </div>
-            </div>
-          </div>
-        </section>
-      </div>
-
-      <aside class="sidebar" aria-label="Contact and quick info">
-        <section class="card">
-          <div class="card-inner">
-            <h2 class="section-title" style="font-size:16px;margin-bottom:1rem;">Contact</h2>
-            <div class="contact-list">
-              <div class="contact-row">
-                <div class="ci-icon">✉</div>
-                <div>
-                  <p class="ci-lbl">Email</p>
-                  <p class="ci-val"><a href="mailto:eljanajento2003@gmail.com">eljanajento2003@gmail.com</a></p>
-                </div>
-              </div>
-
-              <div class="contact-row">
-                <div class="ci-icon">📞</div>
-                <div>
-                  <p class="ci-lbl">Phone</p>
-                  <p class="ci-val"><a href="tel:+639462982016">+63 946 298 2016</a></p>
-                </div>
-              </div>
-
-              <div class="contact-row">
-                <div class="ci-icon" style="font-size:14px;font-family:'DM Sans',sans-serif;font-weight:700;">in</div>
-                <div>
-                  <p class="ci-lbl">LinkedIn</p>
-                  <p class="ci-val"><a href="https://linkedin.com/in/eljan-ajento" target="_blank" rel="noopener noreferrer">in/eljan-ajento</a></p>
-                </div>
-              </div>
-
-              <div class="contact-row">
-                <div class="ci-icon" style="font-size:18px;">⌥</div>
-                <div>
-                  <p class="ci-lbl">GitHub</p>
-                  <p class="ci-val"><a href="https://github.com/1nsayne" target="_blank" rel="noopener noreferrer">github.com/1nsayne</a></p>
-                </div>
-              </div>
-
-              <div class="contact-row">
-                <div class="ci-icon">📍</div>
-                <div>
-                  <p class="ci-lbl">Location</p>
-                  <p class="ci-val">Camarines Norte, PH</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <section class="card">
-          <div class="card-inner">
-            <h2 class="section-title" style="font-size:16px;margin-bottom:1rem;">Resume</h2>
-            <div class="resume-box">
-              <div>
-                <p class="resume-title">📄 Eljan Ajento</p>
-                <p class="resume-sub">Web Developer · PDF · 2026</p>
-              </div>
-              <a href="assets/docs/Eljan_Ajento_Developer_Resume.pdf" download class="dl-btn">↓ Download</a>
-            </div>
-          </div>
-        </section>
-
-        <section class="card">
-          <div class="card-inner">
-            <h2 class="section-title" style="font-size:16px;margin-bottom:1rem;">At a glance</h2>
-            <div class="stats-row">
-              <div class="stat-box">
-                <p class="stat-num">2+</p>
-                <p class="stat-lbl">Yrs</p>
-              </div>
-              <div class="stat-box">
-                <p class="stat-num">300+</p>
-                <p class="stat-lbl">Users</p>
-              </div>
-              <div class="stat-box">
-                <p class="stat-num">10+</p>
-                <p class="stat-lbl">Skills</p>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <section class="card">
-          <div class="card-inner">
-            <h2 class="section-title" style="font-size:16px;margin-bottom:1rem;">Current stack</h2>
-            <div class="stack-chips">
-              <span class="stack-chip">React</span>
-              <span class="stack-chip">TypeScript</span>
-              <span class="stack-chip">Vite</span>
-              <span class="stack-chip">Firebase</span>
-              <span class="stack-chip">Supabase</span>
-            </div>
-          </div>
-        </section>
-      </aside>
     </div>
+
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <div class="container mobile-nav-inner">
+        <a href="#work">Work</a>
+        <a href="#experience">Experience</a>
+        <a href="#stack">Stack</a>
+        <a href="#contact">Contact</a>
+        <a href="assets/docs/Eljan_Ajento_Developer_Resume.pdf" download>Download Resume (PDF)</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="section hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <div class="status-line">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span>Available for work</span>
+              <span class="sep" aria-hidden="true">/</span>
+              <span>Camarines Norte, Philippines</span>
+            </div>
+
+            <h1 class="hero-title">
+              Full-stack web &amp; Android developer crafting fast, reliable software.
+            </h1>
+
+            <p class="hero-lead">
+              I&rsquo;m Eljan Ajento (<code>1nsayne</code>), a BSIT developer focused on React, TypeScript, Next.js, and Kotlin — building everything from role-based HR systems serving 300+ employees to open-source native Android apps.
+            </p>
+
+            <div class="hero-cta">
+              <a class="btn btn-primary" href="mailto:eljanajento2003@gmail.com">
+                Get in touch
+              </a>
+              <a class="btn btn-secondary" href="assets/docs/Eljan_Ajento_Developer_Resume.pdf" download>
+                Download CV
+              </a>
+              <div class="hero-links">
+                <a href="https://github.com/1nsayne" target="_blank" rel="noopener noreferrer">
+                  GitHub <span aria-hidden="true">&#8599;</span>
+                </a>
+                <a href="https://linkedin.com/in/eljan-ajento" target="_blank" rel="noopener noreferrer">
+                  LinkedIn <span aria-hidden="true">&#8599;</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-portrait-wrap">
+            <div class="hero-portrait">
+              <img src="assets/img/AJENTO,%20ELJAN.jpg" alt="Portrait of Eljan Ajento" width="320" height="400" />
+            </div>
+          </div>
+        </div>
+
+        <dl class="facts-strip">
+          <div>
+            <dt>Experience</dt>
+            <dd>2+ Years (Web &amp; Mobile)</dd>
+          </div>
+          <div>
+            <dt>Production Scale</dt>
+            <dd>300+ Internal Users</dd>
+          </div>
+          <div>
+            <dt>Education</dt>
+            <dd>BSIT · Univ. of Camarines Norte</dd>
+          </div>
+          <div>
+            <dt>Primary Focus</dt>
+            <dd>Full-Stack · Android · SOC</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Selected Work -->
+    <section class="section" id="work">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Selected Work</p>
+            <h2 class="section-title">Shipped projects.</h2>
+          </div>
+          <p class="section-note">Select any project to inspect screenshots, architecture, and deliverables.</p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- 01: Audra -->
+          <article class="project-card" data-project="audra" tabindex="0" role="button" aria-label="Open Audra case study">
+            <div class="project-media project-media-phones">
+              <div class="phone-pair" aria-hidden="true">
+                <img class="phone-shot" src="assets/img/projects/audra/now_playing_cd.jpg" alt="Audra Clear CD Now Playing screen" loading="lazy" />
+                <img class="phone-shot" src="assets/img/projects/audra/now_playing_visualizer.jpg" alt="Audra Audio-Reactive FFT visualizer screen" loading="lazy" />
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <span class="project-index">01</span>
+                <span class="project-kind">Android &amp; Next.js</span>
+              </div>
+              <h3 class="project-title">Audra — Hi-Res Music Player</h3>
+              <p class="project-desc">
+                Open-source native Android music player with local Hi-Res FLAC/WAV playback, 6 live Now Playing visualizers, 10-band DSP EQ, AES-256-GCM Keystore encryption, signed in-app updates, and an accompanying Next.js website.
+              </p>
+              <p class="project-stack">Kotlin · Jetpack Compose · Media3 · Next.js · TypeScript</p>
+              <div class="project-links">
+                <button class="text-action" type="button" data-open-project="audra">Case study &rarr;</button>
+                <div class="external-links">
+                  <a href="https://audra-player.vercel.app" target="_blank" rel="noopener noreferrer">Live &#8599;</a>
+                  <a href="https://github.com/1nsayne/Audra" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 02: HR Ticketing System -->
+          <article class="project-card" data-project="hr-ticketing" tabindex="0" role="button" aria-label="Open HR Ticketing System case study">
+            <div class="project-media">
+              <img src="assets/img/projects/hr-ticketing/dashboard.png" alt="HR Ticketing System performance dashboard" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <span class="project-index">02</span>
+                <span class="project-kind">Enterprise Internal Tool</span>
+              </div>
+              <h3 class="project-title">HR Ticketing System (DMTS)</h3>
+              <p class="project-desc">
+                Internal HR operations and ticketing platform built for ~300 employees at Digital Minds BPO Services Inc., unifying ticket workflows, employee records, audit logs, archives, and role-based access control.
+              </p>
+              <p class="project-stack">React · TypeScript · Vite · Firebase · Supabase</p>
+              <div class="project-links">
+                <button class="text-action" type="button" data-open-project="hr-ticketing">Case study &rarr;</button>
+                <div class="external-links">
+                  <a href="https://github.com/1nsayne/HRIS-Web-Application" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 03: Say It, Not Just You -->
+          <article class="project-card" data-project="say-it" tabindex="0" role="button" aria-label="Open Say It, Not Just You case study">
+            <div class="project-media">
+              <img src="assets/img/projects/say-it-not-just-for-you/say-it-ui.png" alt="Say It, Not Just You community message board" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <span class="project-index">03</span>
+                <span class="project-kind">Full-Stack Web App</span>
+              </div>
+              <h3 class="project-title">Say It, Not Just You</h3>
+              <p class="project-desc">
+                Anonymous community message board where visitors publish letters, filter by category, search discussions, comment, and react with hearts in real time without creating an account.
+              </p>
+              <p class="project-stack">React · TypeScript · Vite · Firestore</p>
+              <div class="project-links">
+                <button class="text-action" type="button" data-open-project="say-it">Case study &rarr;</button>
+                <div class="external-links">
+                  <a href="https://say-it-not-just-you.vercel.app" target="_blank" rel="noopener noreferrer">Live &#8599;</a>
+                  <a href="https://github.com/1nsayne/Say-it.-Not-just-you" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 04: POS System -->
+          <article class="project-card" data-project="pos" tabindex="0" role="button" aria-label="Open Offline POS System case study">
+            <div class="project-media">
+              <img src="assets/img/projects/pos-system/pos_main.png" alt="Offline POS System checkout screen" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <span class="project-index">04</span>
+                <span class="project-kind">Desktop Business App</span>
+              </div>
+              <h3 class="project-title">Offline POS &amp; Inventory System</h3>
+              <p class="project-desc">
+                Portable retail point-of-sale application with admin/cashier roles, barcode generation and webcam scanning, multi-method checkout, thermal receipt printing, sales reporting, and single-file SQLite storage.
+              </p>
+              <p class="project-stack">Python · SQLite · SHA-256 · Code128 / EAN-13</p>
+              <div class="project-links">
+                <button class="text-action" type="button" data-open-project="pos">Case study &rarr;</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Education -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Background</p>
+            <h2 class="section-title">Experience &amp; education.</h2>
+          </div>
+        </div>
+
+        <div class="timeline-list">
+          <article class="timeline-row">
+            <div class="timeline-meta">
+              <span class="timeline-date">Feb &ndash; May 2026</span>
+              <span class="timeline-place">Camarines Norte, PH</span>
+            </div>
+            <div class="timeline-content">
+              <h3>IT &amp; Frontend Developer Intern</h3>
+              <p class="timeline-org">Digital Minds BPO Services Inc.</p>
+              <ul class="bullet-list">
+                <li>Built modular UI workflows with React, TypeScript, and Vite for an internal HR ticketing platform serving ~300 employees.</li>
+                <li>Implemented Firebase Authentication, role-based access control (Super Admin, Admin, Employee), and Firestore / Supabase data integrations.</li>
+                <li>Delivered dashboard analytics, request filtering, activity audit logs, and non-destructive record archiving.</li>
+                <li>Collaborated with the engineering team on workflow automation, code quality, and technical documentation.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-row">
+            <div class="timeline-meta">
+              <span class="timeline-date">2024 &ndash; Present</span>
+              <span class="timeline-place">Self-Employed</span>
+            </div>
+            <div class="timeline-content">
+              <h3>Freelance Web &amp; Mobile Developer</h3>
+              <p class="timeline-org">Independent &amp; Open Source</p>
+              <ul class="bullet-list">
+                <li>Designed and shipped full-stack web apps, offline business systems, and native Android software end-to-end.</li>
+                <li>Architected responsive frontends with clean component systems, dark/light theming, and fast static/ISR deployments on Vercel.</li>
+                <li>Built automated CI/CD release pipelines with GitHub Actions, signed Android APK builds, and SHA-256 artifact verification.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-row">
+            <div class="timeline-meta">
+              <span class="timeline-date">2022 &ndash; 2026</span>
+              <span class="timeline-place">Education</span>
+            </div>
+            <div class="timeline-content">
+              <h3>Bachelor of Science in Information Technology (BSIT)</h3>
+              <p class="timeline-org">University of Camarines Norte</p>
+              <p class="timeline-summary">
+                Focused on full-stack software engineering, database systems, IT infrastructure support, and defensive security fundamentals.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Stack -->
+    <section class="section" id="stack">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Capabilities</p>
+            <h2 class="section-title">Technical stack.</h2>
+          </div>
+          <p class="section-note">Tools and platforms I use in production.</p>
+        </div>
+
+        <div class="stack-table">
+          <div class="stack-row">
+            <h3 class="stack-category">Languages</h3>
+            <ul class="stack-list">
+              <li>TypeScript</li>
+              <li>JavaScript</li>
+              <li>Kotlin</li>
+              <li>Python</li>
+              <li>Java</li>
+              <li>C#</li>
+              <li>PHP</li>
+              <li>SQL</li>
+              <li>HTML5 / CSS3</li>
+            </ul>
+          </div>
+
+          <div class="stack-row">
+            <h3 class="stack-category">Frontend &amp; Mobile</h3>
+            <ul class="stack-list">
+              <li>React</li>
+              <li>Next.js</li>
+              <li>Jetpack Compose</li>
+              <li>Android SDK / Media3</li>
+              <li>Tailwind CSS</li>
+              <li>Vite</li>
+              <li>Vue.js</li>
+            </ul>
+          </div>
+
+          <div class="stack-row">
+            <h3 class="stack-category">Backend &amp; Data</h3>
+            <ul class="stack-list">
+              <li>Node.js</li>
+              <li>Express</li>
+              <li>FastAPI</li>
+              <li>Laravel</li>
+              <li>Firebase Auth &amp; Firestore</li>
+              <li>Supabase</li>
+              <li>PostgreSQL</li>
+              <li>MySQL</li>
+              <li>SQLite</li>
+            </ul>
+          </div>
+
+          <div class="stack-row">
+            <h3 class="stack-category">Cloud, Tooling &amp; Security</h3>
+            <ul class="stack-list">
+              <li>Vercel</li>
+              <li>Cloudflare</li>
+              <li>Git &amp; GitHub Actions</li>
+              <li>Role-Based Access Control</li>
+              <li>Android Keystore (AES-256-GCM)</li>
+              <li>IT Support &amp; SOC Fundamentals</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section-last" id="contact">
+      <div class="container">
+        <div class="contact-grid">
+          <div>
+            <p class="eyebrow">Contact</p>
+            <h2 class="section-title">Let&rsquo;s build something solid.</h2>
+            <p class="contact-lead">
+              Open to Frontend, Full-Stack Web, Android Developer, IT Support, and entry-level SOC Analyst opportunities — as well as freelance collaborations.
+            </p>
+
+            <div class="contact-actions">
+              <a class="btn btn-primary" href="mailto:eljanajento2003@gmail.com">Send an email</a>
+              <a class="btn btn-secondary" href="assets/docs/Eljan_Ajento_Developer_Resume.pdf" download>Download Resume (PDF)</a>
+            </div>
+          </div>
+
+          <dl class="contact-table">
+            <div>
+              <dt>Email</dt>
+              <dd class="contact-email-cell">
+                <a href="mailto:eljanajento2003@gmail.com">eljanajento2003@gmail.com</a>
+                <button class="copy-btn" id="copyEmailBtn" type="button" data-copy="eljanajento2003@gmail.com">Copy</button>
+              </dd>
+            </div>
+            <div>
+              <dt>Phone</dt>
+              <dd><a href="tel:+639462982016">+63 946 298 2016</a></dd>
+            </div>
+            <div>
+              <dt>GitHub</dt>
+              <dd><a href="https://github.com/1nsayne" target="_blank" rel="noopener noreferrer">github.com/1nsayne &#8599;</a></dd>
+            </div>
+            <div>
+              <dt>LinkedIn</dt>
+              <dd><a href="https://linkedin.com/in/eljan-ajento" target="_blank" rel="noopener noreferrer">linkedin.com/in/eljan-ajento &#8599;</a></dd>
+            </div>
+            <div>
+              <dt>Location</dt>
+              <dd>Camarines Norte, Philippines</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <div class="project-modal" id="hrProjectModal" aria-hidden="true">
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>&copy; <span id="year">2026</span> Eljan Ajento</span>
+      <div class="footer-links">
+        <a href="https://github.com/1nsayne" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://linkedin.com/in/eljan-ajento" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://audra-player.vercel.app" target="_blank" rel="noopener noreferrer">Audra</a>
+        <a href="mailto:eljanajento2003@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Reusable Case-Study Modal -->
+  <div class="modal" id="projectModal" aria-hidden="true">
     <div class="modal-backdrop" data-modal-close></div>
-    <section class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="hrModalTitle" tabindex="-1">
-      <button class="modal-close" type="button" aria-label="Close project details" data-modal-close>&times;</button>
-
-      <div class="modal-hero">
+    <section class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle" tabindex="-1">
+      <div class="modal-header">
         <div>
-          <p class="modal-kicker">Featured Project</p>
-          <h2 class="modal-title" id="hrModalTitle">HR Ticketing System (DMTS)</h2>
-          <p class="modal-subtitle">An internal web application for Digital Minds BPO Services Inc. that helps employees submit concerns, monitor ticket progress, and communicate with administrators in one centralized workspace.</p>
+          <p class="eyebrow" id="modalKind"></p>
+          <h2 class="modal-title" id="modalTitle"></h2>
         </div>
-        <a class="modal-repo" href="https://github.com/1nsayne/HR-Ticketing-System" target="_blank" rel="noopener noreferrer">View GitHub</a>
+        <button class="icon-btn modal-close" type="button" aria-label="Close case study" data-modal-close>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12"></path>
+          </svg>
+        </button>
       </div>
 
-      <div class="project-meta-grid" aria-label="Project facts">
-        <div>
-          <span>Company</span>
-          <strong>Digital Minds BPO Services Inc.</strong>
+      <p class="modal-subtitle" id="modalSubtitle"></p>
+
+      <div class="modal-links" id="modalLinks"></div>
+
+      <dl class="modal-facts" id="modalFacts"></dl>
+
+      <div class="modal-gallery">
+        <div class="modal-stage" id="modalStage">
+          <img id="modalMainImg" src="" alt="" />
         </div>
-        <div>
-          <span>Role</span>
-          <strong>Frontend Developer Intern</strong>
+        <div class="modal-stage-bar">
+          <p class="modal-caption" id="modalCaption"></p>
+          <div class="modal-nav-btns" id="modalNavBtns">
+            <button class="icon-btn" id="modalPrev" type="button" aria-label="Previous screenshot">&larr;</button>
+            <span class="modal-counter" id="modalCounter"></span>
+            <button class="icon-btn" id="modalNext" type="button" aria-label="Next screenshot">&rarr;</button>
+          </div>
         </div>
-        <div>
-          <span>Duration</span>
-          <strong>Feb 2026 - May 2026</strong>
-        </div>
-        <div>
-          <span>Scope</span>
-          <strong>Internal tool for 300 employees</strong>
-        </div>
+        <div class="modal-thumbs" id="modalThumbs" role="list"></div>
       </div>
 
-      <div class="modal-content">
-        <div class="modal-gallery" aria-label="HR Ticketing System screenshots">
-          <figure class="modal-shot">
-            <img class="modal-main-image" src="assets/img/projects/hr-ticketing/dashboard.png" alt="HR Ticketing System dashboard overview">
-            <figcaption class="modal-caption">Dashboard overview with ticket totals, open requests, in-progress work, resolved tickets, closed tickets, recent activities, personal summaries, and quick navigation cards.</figcaption>
-          </figure>
-
-          <div class="modal-thumbs" role="list">
-            <button class="modal-thumb active" type="button" role="listitem" data-full="assets/img/projects/hr-ticketing/dashboard.png" data-caption="Dashboard overview with ticket totals, open requests, in-progress work, resolved tickets, closed tickets, recent activities, personal summaries, and quick navigation cards." aria-label="Show dashboard overview screenshot">
-              <img src="assets/img/projects/hr-ticketing/dashboard.png" alt="">
-              <span>Dashboard</span>
-            </button>
-            <button class="modal-thumb" type="button" role="listitem" data-full="assets/img/projects/hr-ticketing/tickets.png" data-caption="Ticket management view for creating, assigning, filtering, sorting, updating, resolving, closing, and reviewing support requests." aria-label="Show ticket management screenshot">
-              <img src="assets/img/projects/hr-ticketing/tickets.png" alt="">
-              <span>Tickets</span>
-            </button>
-            <button class="modal-thumb" type="button" role="listitem" data-full="assets/img/projects/hr-ticketing/recent.png" data-caption="Recent actions log that records user activity, action type, date, and time for ticket, employee, category, account, and archive changes." aria-label="Show recent actions screenshot">
-              <img src="assets/img/projects/hr-ticketing/recent.png" alt="">
-              <span>Activity</span>
-            </button>
-            <button class="modal-thumb" type="button" role="listitem" data-full="assets/img/projects/hr-ticketing/categories.png" data-caption="Category management for creating, editing, deleting, activating, deactivating, validating, and color-tagging request categories." aria-label="Show category management screenshot">
-              <img src="assets/img/projects/hr-ticketing/categories.png" alt="">
-              <span>Categories</span>
-            </button>
-            <button class="modal-thumb" type="button" role="listitem" data-full="assets/img/projects/hr-ticketing/archive.png" data-caption="Archive module for restoring archived tickets, employees, and categories while preventing accidental permanent record loss." aria-label="Show archive system screenshot">
-              <img src="assets/img/projects/hr-ticketing/archive.png" alt="">
-              <span>Archive</span>
-            </button>
-            <button class="modal-thumb" type="button" role="listitem" data-full="assets/img/projects/hr-ticketing/emp_management.png" data-caption="Employee management view for employee ID, name, email, department, position, contact details, employment status, and account status records." aria-label="Show employee management screenshot">
-              <img src="assets/img/projects/hr-ticketing/emp_management.png" alt="">
-              <span>Employees</span>
-            </button>
-            <button class="modal-thumb" type="button" role="listitem" data-full="assets/img/projects/hr-ticketing/create_acc.png" data-caption="Account creation workflow for assigning roles, validating email addresses, checking duplicate accounts, generating default passwords, and activating users." aria-label="Show account creation screenshot">
-              <img src="assets/img/projects/hr-ticketing/create_acc.png" alt="">
-              <span>Accounts</span>
-            </button>
-            <button class="modal-thumb" type="button" role="listitem" data-full="assets/img/projects/hr-ticketing/login_ss.png" data-caption="Secure login with Firebase Authentication, email and password access, protected routes, session persistence, validation, and role-based access control." aria-label="Show secure login screenshot">
-              <img src="assets/img/projects/hr-ticketing/login_ss.png" alt="">
-              <span>Login</span>
-            </button>
-          </div>
-        </div>
-
-        <div class="modal-details">
-          <div class="detail-block">
-            <h3>Project overview</h3>
-            <p>DMTS streamlines HR operations by replacing scattered messages and manual paperwork with a searchable ticket workflow. Employees can submit concerns, track progress, and view their own ticket history, while administrators can manage requests, employees, categories, accounts, and archives.</p>
-          </div>
-          <div class="detail-block">
-            <h3>My contributions</h3>
-            <ul class="contrib-list">
-              <li>Developed responsive interfaces using React, TypeScript, and Vite.</li>
-              <li>Built reusable UI components for tickets, employees, categories, and accounts.</li>
-              <li>Integrated Firebase Authentication with protected routes and role-based access.</li>
-              <li>Connected frontend workflows to Firebase Firestore and Supabase data sources.</li>
-              <li>Implemented ticket creation, status tracking, activity history, validation, and user feedback states.</li>
-              <li>Collaborated through Git and GitHub to deliver features and maintain code quality.</li>
-            </ul>
-          </div>
-          <div class="detail-block">
-            <h3>Technologies</h3>
-            <div class="modal-tags">
-              <span>React</span>
-              <span>TypeScript</span>
-              <span>Vite</span>
-              <span>Firebase Auth</span>
-              <span>Firebase</span>
-              <span>Firestore</span>
-              <span>Supabase</span>
-              <span>HTML5</span>
-              <span>CSS3</span>
-              <span>JavaScript</span>
-              <span>Git</span>
-              <span>GitHub</span>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="project-case-study">
-        <section class="case-section">
-          <h3>Core Features</h3>
-          <div class="feature-grid">
-            <div class="feature-panel">
-              <h4>Secure Login</h4>
-              <p>Email and password authentication, password validation, persistent sessions, protected routes, logout, RBAC, and unauthorized access prevention.</p>
-            </div>
-            <div class="feature-panel">
-              <h4>Dashboard</h4>
-              <p>Total, open, in-progress, resolved, and closed ticket counters with recent activity, personal summaries, and quick navigation cards.</p>
-            </div>
-            <div class="feature-panel">
-              <h4>Ticket Management</h4>
-              <p>Ticket creation, categories, subjects, issue descriptions, history, editing before processing, canceling, assigning, internal notes, filtering, search, sorting, resolving, and closing.</p>
-            </div>
-            <div class="feature-panel">
-              <h4>Recent Actions</h4>
-              <p>Activity records for ticket creation, updates, assignments, closures, account creation, employee updates, category changes, and archive actions.</p>
-            </div>
-            <div class="feature-panel">
-              <h4>Categories</h4>
-              <p>Create, edit, delete, activate, deactivate, describe, color-code, and validate categories such as HR Concern, Payroll, IT Support, Facilities, Recruitment, and Administrative Request.</p>
-            </div>
-            <div class="feature-panel">
-              <h4>Archive System</h4>
-              <p>Archive and restore tickets, employees, and categories, with permanent delete limited to authorized administrators to protect historical records.</p>
-            </div>
-            <div class="feature-panel">
-              <h4>Employee Management</h4>
-              <p>Manage employee ID, full name, email, department, position, contact number, employment status, account status, profiles, activation, deactivation, filters, and search.</p>
-            </div>
-            <div class="feature-panel">
-              <h4>Account Creation</h4>
-              <p>Create employee accounts, assign roles, validate email addresses, prevent duplicates, generate default passwords, reset passwords, and control account status.</p>
-            </div>
-          </div>
-        </section>
-
-        <section class="case-section">
-          <h3>Roles &amp; Permissions</h3>
-          <div class="role-grid">
-            <div class="role-panel">
-              <h4>Super Administrator</h4>
-              <p>Full system access, including dashboard, users, employees, categories, tickets, archive, reports, account creation, settings, logs, record deletion, restoration, and role management.</p>
-            </div>
-            <div class="role-panel">
-              <h4>Administrator</h4>
-              <p>Handles daily operations: dashboard, tickets, categories, employees, archives, account creation, ticket assignment, status updates, and activity logs.</p>
-            </div>
-            <div class="role-panel">
-              <h4>Employee</h4>
-              <p>Can log in, create tickets, view their own requests, update pending tickets, cancel tickets, view status, edit profile, and change password.</p>
-            </div>
-          </div>
-        </section>
-
-        <section class="case-section compact">
-          <h3>Search, Security &amp; UI</h3>
-          <div class="detail-split">
-            <div>
-              <h4>Search and filters</h4>
-              <p>Search by ticket ID, employee name, category, status, date, and department. Filters include pending, open, in progress, resolved, closed, and archived records.</p>
-            </div>
-            <div>
-              <h4>Security</h4>
-              <p>Firebase Authentication, protected routes, role-based access control, session persistence, input validation, duplicate prevention, secure database rules, and restricted unauthorized access.</p>
-            </div>
-            <div>
-              <h4>Interface highlights</h4>
-              <p>Responsive layouts, modern dashboard, sidebar navigation, status badges, search, pagination, loading indicators, confirmation dialogs, toast notifications, and mobile-friendly screens.</p>
-            </div>
-          </div>
-        </section>
-      </div>
-    </section>
-  </div>
-
-  <div class="project-modal" id="sayItProjectModal" aria-hidden="true">
-    <div class="modal-backdrop" data-modal-close></div>
-    <section class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="sayItModalTitle" tabindex="-1">
-      <button class="modal-close" type="button" aria-label="Close project details" data-modal-close>&times;</button>
-
-      <div class="modal-hero">
+      <div class="modal-columns">
         <div>
-          <p class="modal-kicker">Full-Stack Project</p>
-          <h2 class="modal-title" id="sayItModalTitle">Say It, Not Just You</h2>
-          <p class="modal-subtitle">A web-based anonymous community platform where anyone can share thoughts, experiences, confessions, opinions, and advice without creating an account.</p>
-        </div>
-        <span class="modal-repo">Anonymous message board</span>
-      </div>
-
-      <div class="project-meta-grid" aria-label="Project facts">
-        <div>
-          <span>Type</span>
-          <strong>Anonymous Community Message Board</strong>
+          <h3 class="modal-subheading">Overview &amp; Contributions</h3>
+          <p class="modal-overview" id="modalOverview"></p>
+          <ul class="bullet-list" id="modalHighlights"></ul>
         </div>
         <div>
-          <span>Role</span>
-          <strong>Full-Stack Developer</strong>
+          <h3 class="modal-subheading">Architecture &amp; Stack</h3>
+          <ul class="modal-spec-list" id="modalSpecs"></ul>
+          <div class="modal-stack-tags" id="modalStack"></div>
         </div>
-        <div>
-          <span>Platform</span>
-          <strong>React, Vite, Firebase</strong>
-        </div>
-        <div>
-          <span>Access</span>
-          <strong>No account required for users</strong>
-        </div>
-      </div>
-
-      <div class="modal-content">
-        <div class="modal-gallery" aria-label="Say It, Not Just You screenshot">
-          <figure class="modal-shot">
-            <img class="modal-main-image" src="assets/img/projects/say-it-not-just-for-you/say-it-ui.png" alt="Say It, Not Just You community feed interface">
-            <figcaption class="modal-caption">Community feed interface for anonymous posts, search, comments, categories, and heart-based engagement.</figcaption>
-          </figure>
-
-          <div class="modal-thumbs single-thumb" role="list">
-            <button class="modal-thumb active" type="button" role="listitem" data-full="assets/img/projects/say-it-not-just-for-you/say-it-ui.png" data-caption="Community feed interface for anonymous posts, search, comments, categories, and heart-based engagement." aria-label="Show Say It community feed screenshot">
-              <img src="assets/img/projects/say-it-not-just-for-you/say-it-ui.png" alt="">
-              <span>Community Feed</span>
-            </button>
-          </div>
-        </div>
-
-        <div class="modal-details">
-          <div class="detail-block">
-            <h3>Project overview</h3>
-            <p>Say It, Not Just You gives people a simple place to post anonymously and join discussions without registration. The platform is inspired by community voting systems, while the current experience uses hearts as a lightweight appreciation signal.</p>
-          </div>
-          <div class="detail-block">
-            <h3>Current user features</h3>
-            <ul class="contrib-list">
-              <li>Create anonymous posts with a title and message content.</li>
-              <li>Browse the community feed with newest posts first.</li>
-              <li>Search posts and view total hearts and comments.</li>
-              <li>Add anonymous comments with automatic timestamps.</li>
-              <li>React with one heart per user through browser or session tracking.</li>
-            </ul>
-          </div>
-          <div class="detail-block">
-            <h3>Technologies</h3>
-            <div class="modal-tags">
-              <span>React</span>
-              <span>TypeScript</span>
-              <span>Vite</span>
-              <span>Firestore</span>
-              <span>Firebase Hosting</span>
-              <span>HTML5</span>
-              <span>CSS3</span>
-              <span>JavaScript</span>
-              <span>Git</span>
-              <span>GitHub</span>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="project-case-study">
-        <section class="case-section">
-          <h3>Core Features</h3>
-          <div class="feature-grid">
-            <div class="feature-panel">
-              <h4>Anonymous Posting</h4>
-              <p>Create posts without login, add a title and message, choose an optional topic, record an automatic timestamp, validate character limits, and reduce spam.</p>
-            </div>
-            <div class="feature-panel">
-              <h4>Community Feed</h4>
-              <p>Browse published posts by latest, trending, most upvoted, or newest first, with support for search and pagination or infinite scrolling.</p>
-            </div>
-            <div class="feature-panel">
-              <h4>Hearts &amp; Voting</h4>
-              <p>Support appreciation through hearts with real-time counters, remove-heart behavior, and one-heart-per-user restrictions through browser storage or session tracking.</p>
-            </div>
-            <div class="feature-panel">
-              <h4>Comments</h4>
-              <p>Add anonymous comments, view discussion threads, show timestamps and comment counts, and prepare for nested replies and top/newest sorting.</p>
-            </div>
-            <div class="feature-panel">
-              <h4>Categories</h4>
-              <p>Organize posts into topics such as Confession, School Life, Relationships, Mental Health, Advice, Random Thoughts, Funny Stories, Technology, Gaming, and Other.</p>
-            </div>
-            <div class="feature-panel">
-              <h4>Search &amp; Filters</h4>
-              <p>Search by title, keyword, or category, and filter by trending, new, most commented, and most upvoted posts.</p>
-            </div>
-            <div class="feature-panel">
-              <h4>Admin Dashboard</h4>
-              <p>Moderators can view total posts, comments, hearts received, recent posts, recent comments, and manage inappropriate content.</p>
-            </div>
-            <div class="feature-panel">
-              <h4>Admin Authentication</h4>
-              <p>Protected admin routes with secure login, session authentication, and logout so only administrators can access moderation tools.</p>
-            </div>
-          </div>
-        </section>
-
-        <section class="case-section">
-          <h3>Admin &amp; Moderation</h3>
-          <div class="role-grid">
-            <div class="role-panel">
-              <h4>Dashboard Widgets</h4>
-              <p>Total posts, total comments, total hearts received, recent posts, and recent comments give moderators a quick overview of platform activity.</p>
-            </div>
-            <div class="role-panel">
-              <h4>Post Management</h4>
-              <p>Administrators can view all posts, search posts, open post details, review heart and comment counts, and delete inappropriate content.</p>
-            </div>
-            <div class="role-panel">
-              <h4>Comment Management</h4>
-              <p>Moderators can view comments for each post, search comments, and remove comments that break community standards.</p>
-            </div>
-          </div>
-        </section>
-
-        <section class="case-section compact">
-          <h3>Future Improvements</h3>
-          <div class="detail-split">
-            <div>
-              <h4>Analytics &amp; Growth</h4>
-              <p>Charts for daily active posts, monthly growth, active categories, trending posts, top-liked posts, and engagement metrics.</p>
-            </div>
-            <div>
-              <h4>Safety &amp; Moderation</h4>
-              <p>Reporting, report review, automatic spam detection, profanity filtering, shadow banning, reCAPTCHA, rate limiting, IP-based spam checks, Cloud Functions, and stronger Firebase rules.</p>
-            </div>
-            <div>
-              <h4>Community Features</h4>
-              <p>Nested replies, emoji reactions, bookmarks, trending algorithm, share links, Markdown support, image attachments, anonymous usernames, notifications, and admin moderation alerts.</p>
-            </div>
-          </div>
-        </section>
-      </div>
-    </section>
-  </div>
-
-  <div class="project-modal" id="posProjectModal" aria-hidden="true">
-    <div class="modal-backdrop" data-modal-close></div>
-    <section class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="posModalTitle" tabindex="-1">
-      <button class="modal-close" type="button" aria-label="Close project details" data-modal-close>&times;</button>
-
-      <div class="modal-hero">
-        <div>
-          <p class="modal-kicker">Desktop Business System</p>
-          <h2 class="modal-title" id="posModalTitle">POS System</h2>
-          <p class="modal-subtitle">A portable point-of-sale and inventory application for small stores, combining cashier checkout, admin product control, transaction reports, barcode workflows, and local SQLite data storage.</p>
-        </div>
-        <span class="modal-repo">Offline POS app</span>
-      </div>
-
-      <div class="project-meta-grid" aria-label="Project facts">
-        <div>
-          <span>Type</span>
-          <strong>Point-of-Sale and Inventory System</strong>
-        </div>
-        <div>
-          <span>Role</span>
-          <strong>Full-Stack Developer</strong>
-        </div>
-        <div>
-          <span>Storage</span>
-          <strong>Portable SQLite database</strong>
-        </div>
-        <div>
-          <span>Access</span>
-          <strong>Admin and cashier roles</strong>
-        </div>
-      </div>
-
-      <div class="modal-content">
-        <div class="modal-gallery" aria-label="POS System screenshots">
-          <figure class="modal-shot">
-            <img class="modal-main-image" src="assets/img/projects/pos-system/pos_main.png" alt="POS System checkout screen">
-            <figcaption class="modal-caption">Checkout screen with searchable product cards, category filters, barcode entry, cart controls, payment method selection, tax, discount, and live grand total computation.</figcaption>
-          </figure>
-
-          <div class="modal-thumbs" role="list">
-            <button class="modal-thumb active" type="button" role="listitem" data-full="assets/img/projects/pos-system/pos_main.png" data-caption="Checkout screen with searchable product cards, category filters, barcode entry, cart controls, payment method selection, tax, discount, and live grand total computation." aria-label="Show POS checkout screenshot">
-              <img src="assets/img/projects/pos-system/pos_main.png" alt="">
-              <span>Checkout</span>
-            </button>
-            <button class="modal-thumb" type="button" role="listitem" data-full="assets/img/projects/pos-system/pos_login.png" data-caption="Login screen with username and password access, show or hide password control, SHA-256 password hashing, admin and cashier roles, and default admin account setup." aria-label="Show POS login screenshot">
-              <img src="assets/img/projects/pos-system/pos_login.png" alt="">
-              <span>Login</span>
-            </button>
-            <button class="modal-thumb" type="button" role="listitem" data-full="assets/img/projects/pos-system/pos_products.png" data-caption="Product management table with sortable columns, add, edit, delete, restock actions, barcode generation, low-stock warnings, and out-of-stock highlighting." aria-label="Show POS product management screenshot">
-              <img src="assets/img/projects/pos-system/pos_products.png" alt="">
-              <span>Products</span>
-            </button>
-            <button class="modal-thumb" type="button" role="listitem" data-full="assets/img/projects/pos-system/pos_report.png" data-caption="Reports dashboard with date range filters, order totals, revenue, tax, discounts, transaction history, and itemized order breakdowns." aria-label="Show POS reports screenshot">
-              <img src="assets/img/projects/pos-system/pos_report.png" alt="">
-              <span>Reports</span>
-            </button>
-          </div>
-        </div>
-
-        <div class="modal-details">
-          <div class="detail-block">
-            <h3>Project overview</h3>
-            <p>The POS System keeps store operations available without a server or internet connection. It handles login, inventory, checkout, order history, and local database persistence through one auto-created SQLite file that can be copied to another device.</p>
-          </div>
-          <div class="detail-block">
-            <h3>Key workflows</h3>
-            <ul class="contrib-list">
-              <li>Secure login with admin and cashier access levels.</li>
-              <li>Fast checkout through product clicks, barcode search, or camera-based scanning.</li>
-              <li>Inventory management with stock status, restocking, and generated barcode images.</li>
-              <li>Receipt popup and physical receipt printing after successful payment.</li>
-              <li>Sales reporting with summary cards, date filters, and transaction drill-downs.</li>
-            </ul>
-          </div>
-          <div class="detail-block">
-            <h3>Technologies</h3>
-            <div class="modal-tags">
-              <span>Python</span>
-              <span>SQLite</span>
-              <span>SHA-256</span>
-              <span>Role-Based Access</span>
-              <span>Barcode Scanner</span>
-              <span>Receipt Printing</span>
-              <span>Code128</span>
-              <span>EAN-13</span>
-              <span>Offline Storage</span>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="project-case-study">
-        <section class="case-section">
-          <h3>Core Features</h3>
-          <div class="feature-grid">
-            <div class="feature-panel">
-              <h4>Login &amp; Authentication</h4>
-              <p>Username and password login, show or hide password toggle, SHA-256 password hashing, admin and cashier roles, top-bar user badge, logout, and default admin credentials.</p>
-            </div>
-            <div class="feature-panel">
-              <h4>User Management</h4>
-              <p>Admin-protected user controls from the login screen, including adding users, assigning roles, deleting non-default users, and changing any user's password.</p>
-            </div>
-            <div class="feature-panel">
-              <h4>Checkout</h4>
-              <p>Product grid, live search, category filter, cart table, quantity controls, remove and clear cart actions, 10% tax, optional discount, and empty-cart checkout blocking.</p>
-            </div>
-            <div class="feature-panel">
-              <h4>Payments &amp; Receipts</h4>
-              <p>Cash, Card, GCash, and Maya payment methods with real-time totals, itemized receipt popup, receipt printing to a physical printer, and automatic stock deduction after payment.</p>
-            </div>
-            <div class="feature-panel">
-              <h4>Product Management</h4>
-              <p>Sortable product table, add, edit, delete, quick restock, low-stock and out-of-stock highlighting, category support, barcode fields, and rendered barcode previews.</p>
-            </div>
-            <div class="feature-panel">
-              <h4>Barcode Workflows</h4>
-              <p>Auto-generated product barcodes, barcode search at checkout, phone or webcam barcode scanning, and scan-to-cart behavior for faster cashier transactions.</p>
-            </div>
-            <div class="feature-panel">
-              <h4>Reports</h4>
-              <p>Date range filtering, order count, total revenue, tax collected, discounts given, transaction history, and clickable order details with full itemized breakdowns.</p>
-            </div>
-            <div class="feature-panel">
-              <h4>SQLite Database</h4>
-              <p>Single auto-created database file with categories, products, orders, order items, and users, making the system portable and usable without a server.</p>
-            </div>
-          </div>
-        </section>
-
-        <section class="case-section">
-          <h3>Roles &amp; Access</h3>
-          <div class="role-grid">
-            <div class="role-panel">
-              <h4>Admin</h4>
-              <p>Can manage users, products, categories, stock, reports, passwords, and protected system actions.</p>
-            </div>
-            <div class="role-panel">
-              <h4>Cashier</h4>
-              <p>Can log in, search or scan products, build carts, apply discounts, select payment methods, complete sales, and print receipts.</p>
-            </div>
-            <div class="role-panel">
-              <h4>Default Account</h4>
-              <p>The default admin account is admin / admin123 and is protected from deletion to prevent lockout.</p>
-            </div>
-          </div>
-        </section>
-
-        <section class="case-section compact">
-          <h3>Data &amp; Operations</h3>
-          <div class="detail-split">
-            <div>
-              <h4>Inventory accuracy</h4>
-              <p>Stock levels are displayed on product cards, warned at 10 units or fewer, marked red when out of stock, and automatically reduced after payment.</p>
-            </div>
-            <div>
-              <h4>Transaction history</h4>
-              <p>Orders store item lines, subtotal, tax, discount, total, payment method, date, and order number for reporting and later review.</p>
-            </div>
-            <div>
-              <h4>Portability</h4>
-              <p>The SQLite database travels with the app, so moving all categories, products, users, orders, and order items only requires copying the database file.</p>
-            </div>
-          </div>
-        </section>
       </div>
     </section>
   </div>
